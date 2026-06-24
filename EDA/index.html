@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workforce Attrition & Performance Analytics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h2>Analytics</h2>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#workforce">Workforce Overview</a></li>
+                <li><a href="#attrition">Attrition Analysis</a></li>
+                <li><a href="#experience">Experience Analysis</a></li>
+                <li><a href="#performance">Performance Analysis</a></li>
+                <li><a href="#correlation">Correlation Analysis</a></li>
+                <li><a href="#findings">Key Findings</a></li>
+            </ul>
+        </nav>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <!-- Hero -->
+
+        <section class="hero" id="overview">
+
+            <h1>Workforce Attrition & Performance Analytics</h1>
+
+            <p>
+                Exploratory Data Analysis Dashboard for Employee Attrition,
+                Workforce Demographics, Performance Metrics and Business Insights.
+            </p>
+
+        </section>
+
+        <!-- KPI SECTION -->
+
+        <section class="kpi-section">
+
+            <div class="kpi-card">
+                <h3>Total Employees</h3>
+                <h2 class="counter" data-target="487">0</h2>
+            </div>
+
+            <div class="kpi-card">
+                <h3>Attrition Rate</h3>
+                <h2 class="counter-percent" data-target="14.58">0</h2>
+            </div>
+
+            <div class="kpi-card">
+                <h3>Average Income</h3>
+                <h2 class="counter" data-target="72974">0</h2>
+            </div>
+
+            <div class="kpi-card">
+                <h3>Avg Satisfaction</h3>
+                <h2 class="counter-decimal" data-target="3.6">0</h2>
+            </div>
+
+            <div class="kpi-card">
+                <h3>Avg Experience</h3>
+                <h2 class="counter-decimal" data-target="10.4">0</h2>
+            </div>
+
+            <div class="kpi-card">
+                <h3>Departments</h3>
+                <h2 class="counter" data-target="6">0</h2>
+            </div>
+
+            <div class="kpi-card">
+                <h3>Avg Training Hours</h3>
+                <h2 class="counter-decimal" data-target="40.2">0</h2>
+            </div>
+
+        </section>
+
+        <!-- WORKFORCE -->
+
+        <section id="workforce">
+
+            <div class="section-title">
+                <h2>Workforce Overview</h2>
+            </div>
+
+            <div class="graph-grid">
+
+                <div class="graph-card">
+                    <img src="age_distribution.png" alt="Age Distribution">
+                    <div class="insight">
+                        Age distribution of employees across the organization.
+                        Identify dominant workforce age groups and demographic trends.
+                    </div>
+                </div>
+
+                <div class="graph-card">
+                    <img src="department_distribution.png" alt="Department Distribution">
+                    <div class="insight">
+                        Department-wise employee distribution.
+                        Highlights the largest and smallest functional teams.
+                    </div>
+                </div>
+
+                <div class="graph-card">
+                    <img src="gender_distribution.png" alt="Gender Distribution">
+                    <div class="insight">
+                        Workforce gender representation across the company.
+                    </div>
+                </div>
+
+                <div class="graph-card">
+                    <img src="attrition_distribution.png" alt="Attrition Distribution">
+                    <div class="insight">
+                        Overall attrition levels among employees.
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ATTRITION -->
+
+        <section id="attrition">
+
+            <div class="section-title">
+                <h2>Attrition Analysis</h2>
+            </div>
+
+            <div class="graph-grid">
+
+                <div class="graph-card">
+                    <img src="attrition_department.png" alt="Attrition by Department">
+                    <div class="insight">
+                        Analyze employee turnover across departments and identify high-risk areas.
+                    </div>
+                </div>
+
+                <div class="graph-card">
+                    <img src="income_attrition.png" alt="Income Attrition">
+                    <div class="insight">
+                        Understand the relationship between income levels and employee turnover.
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- EXPERIENCE -->
+
+        <section id="experience">
+
+            <div class="section-title">
+                <h2>Experience Analysis</h2>
+            </div>
+
+            <div class="graph-grid">
+
+                <div class="graph-card">
+                    <img src="years_company_distribution.png" alt="Years At Company">
+                    <div class="insight">
+                        Distribution of employee tenure within the organization.
+                    </div>
+                </div>
+
+                <div class="graph-card">
+                    <img src="years_company_attrition.png" alt="Years At Company Attrition">
+                    <div class="insight">
+                        Explore attrition trends based on years spent at the company.
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PERFORMANCE -->
+
+        <section id="performance">
+
+            <div class="section-title">
+                <h2>Performance & Training Analysis</h2>
+            </div>
+
+            <div class="graph-grid">
+
+                <div class="graph-card">
+                    <img src="training_hours_distribution.png" alt="Training Hours">
+                    <div class="insight">
+                        Training participation and employee development analysis.
+                    </div>
+                </div>
+
+                <div class="graph-card">
+                    <img src="performance_rating_distribution.png" alt="Performance Rating">
+                    <div class="insight">
+                        Employee performance rating distribution.
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CORRELATION -->
+
+        <section id="correlation">
+
+            <div class="section-title">
+                <h2>Correlation Analysis</h2>
+            </div>
+
+            <div class="graph-full">
+
+                <div class="graph-card">
+
+                    <img src="correlation_heatmap.png" alt="Correlation Heatmap">
+
+                    <div class="insight">
+                        Correlation matrix illustrating relationships between key employee metrics.
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FINDINGS -->
+
+        <section id="findings">
+
+            <div class="section-title">
+                <h2>Key Findings</h2>
+            </div>
+
+            <div class="findings-grid">
+
+                <div class="finding-card">
+                    <h3>Finding 1: Workforce Stability</h3>
+                    <p>
+
+                        The organization demonstrates strong workforce stability, with approximately 85% of employees
+                        remaining with the company. Overall attrition levels are relatively low compared to employee
+                        retention.</p>
+                </div>
+
+                <div class="finding-card">
+                    <h3>Finding 2: Departmental Attrition Patterns</h3>
+                    <p>
+
+                        Employee turnover is present across all departments, with HR and Sales showing comparatively
+                        higher attrition levels. These departments may benefit from targeted retention initiatives.
+                    </p>
+                </div>
+
+                <div class="finding-card">
+                    <h3>Finding 3: Tenure and Retention</h3>
+                    <p>
+
+                        Employees with shorter tenure are more likely to leave the organization. Attrition decreases as
+                        employees spend more years with the company, indicating stronger retention among long-serving
+                        employees.
+                    </p>
+                </div>
+
+                <div class="finding-card">
+                    <h3>Finding 4: Compensation Impact</h3>
+                    <p>
+
+                        Employees who left the organization generally have slightly lower median income levels than
+                        retained employees. Compensation may therefore play a role in employee retention decisions.</p>
+                </div>
+
+                <div class="finding-card">
+                    <h3>Finding 5: Experienced Workforce</h3>
+                    <p>
+
+                        The workforce is primarily concentrated between the ages of 30 and 55, reflecting a mature and
+                        experienced employee population with substantial professional expertise.
+                    </p>
+                </div>
+
+                <div class="finding-card">
+                    <h3>Finding 6: Training and Performance</h3>
+                    <p>
+
+                        Most employees receive regular training and achieve average to above-average performance
+                        ratings. This suggests the organization maintains a consistent focus on employee development and
+                        performance management.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+
+            <p>
+                Data Analytics Project | Exploratory Data Analysis Dashboard
+            </p>
+
+        </footer>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>

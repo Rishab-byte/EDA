@@ -1,0 +1,501 @@
+Employee_ID,Age,Gender,Department,Job_Role,Monthly_Income,Years_At_Company,Years_In_Current_Role,Job_Satisfaction,Work_Life_Balance,Overtime,Distance_From_Home,Training_Hours,Performance_Rating,Education_Level,Marital_Status,Attrition,Joining_Date
+EMP0001,23.0,Male,Marketing,Marketing Executive,50059.0,2,1,High,Good,Yes,6.0,32.0,3,Diploma,Divorced,No,2015-09-18
+EMP0002,34.0,Female,Sales,Account Manager,72349.0,11,10,High,Poor,Yes,18.0,24.0,4,Diploma,Married,No,2024-06-24
+EMP0003,46.0,Female,Sales,Sales Executive,55603.0,3,2,Medium,Fair,Yes,40.0,51.0,2,Bachelor,Divorced,No,2016-10-07
+EMP0004,36.0,Female,Sales,Sales Executive,69280.0,9,1,High,Good,Yes,5.0,26.0,3,Bachelor,Single,No,2019-09-13
+EMP0005,46.0,Female,HR,Recruiter,59408.0,8,8,Low,Excellent,Yes,5.0,32.0,4,Master,Divorced,No,2023-12-31
+EMP0006,35.0,Female,Marketing,Digital Marketer,77594.0,10,7,Medium,Fair,No,38.0,56.0,4,Bachelor,Single,No,2020-11-22
+EMP0007,27.0,Female,Operations,Operations Manager,56048.0,6,0,Medium,Poor,No,36.0,6.0,4,Bachelor,Single,No,2025-07-01
+EMP0008,39.0,Male,Marketing,Brand Manager,68133.0,10,1,High,Good,Yes,20.0,69.0,2,Bachelor,Single,No,2019-01-03
+EMP0009,56.0,Male,IT,Data Analyst,145368.0,33,0,Medium,Excellent,No,16.0,77.0,3,,Single,No,2020-05-15
+EMP0010,26.0,Male,Marketing,Digital Marketer,,4,1,Medium,Excellent,No,20.0,56.0,4,PhD,Divorced,No,2019-10-02
+EMP0011,55.0,Male,IT,ML Engineer,111477.0,28,3,High,Good,Yes,5.0,9.0,2,Master,Single,Yes,2016-04-27
+EMP0012,39.0,Male,Operations,Operations Executive,81727.0,15,6,High,Fair,No,7.0,17.0,5,Bachelor,Married,No,2024-02-17
+EMP0013,51.0,Male,Finance,Accountant,500000.0,27,1,Very High,Fair,No,28.0,28.0,3,Bachelor,Single,No,2025-01-23
+EMP0014,57.0,Male,Sales,Sales Representative,67539.0,6,0,High,Fair,Yes,26.0,12.0,3,Diploma,Single,No,2025-10-18
+EMP0015,51.0,Female,Finance,Accountant,81886.0,9,6,Medium,Excellent,No,4.0,11.0,3,Bachelor,Divorced,No,2016-05-14
+EMP0016,25.0,Male,Operations,Operations Executive,52442.0,4,0,Medium,Fair,No,40.0,15.0,4,Bachelor,Divorced,No,2020-07-09
+EMP0017,42.0,Male,Operations,Coordinator,63654.0,8,3,High,Good,Yes,30.0,77.0,3,PhD,Single,No,2016-08-17
+EMP0018,54.0,Male,Operations,Operations Executive,90056.0,16,4,Medium,Good,Yes,36.0,43.0,3,Master,Single,No,2021-10-14
+EMP0019,29.0,Female,HR,Recruiter,41373.0,1,0,Medium,Good,No,4.0,16.0,4,Bachelor,Married,No,2025-12-16
+EMP0020,43.0,Male,Sales,Sales Executive,58264.0,4,2,High,Fair,No,24.0,79.0,4,Bachelor,Married,No,2018-05-06
+EMP0021,41.0,Male,HR,HR Executive,59693.0,11,0,Medium,Good,No,11.0,27.0,4,Master,Single,No,2018-06-20
+EMP0022,43.0,Female,HR,HR Manager,61575.0,13,12,Medium,Poor,Yes,23.0,44.0,4,Master,Single,No,2019-06-23
+EMP0023,34.0,Male,HR,HR Executive,59781.0,6,2,Medium,Good,Yes,8.0,38.0,4,Diploma,Married,No,2022-06-05
+EMP0024,60.0,Male,Sales,Sales Executive,96883.0,27,11,Medium,Good,No,34.0,73.0,4,Bachelor,Divorced,No,2024-10-12
+EMP0025,34.0,Female,Marketing,Brand Manager,60597.0,5,3,High,Fair,No,27.0,46.0,4,Bachelor,Married,No,2026-05-17
+EMP0026,34.0,Female,Operations,Operations Executive,67953.0,6,5,High,Good,No,14.0,60.0,3,Master,Divorced,No,2021-10-25
+EMP0027,51.0,Male,Marketing,Digital Marketer,74293.0,14,7,High,Fair,No,16.0,44.0,5,Diploma,Single,No,2022-07-08
+EMP0028,24.0,Female,HR,HR Executive,51373.0,1,1,,Good,No,26.0,36.0,4,Diploma,Divorced,No,2023-08-12
+EMP0029,49.0,Female,Sales,Sales Executive,63431.0,7,2,High,Good,Yes,40.0,,3,Bachelor,Divorced,No,2022-02-12
+EMP0030,52.0,Female,Finance,Financial Analyst,111528.0,28,8,High,Good,No,16.0,39.0,4,Bachelor,Divorced,No,2016-09-26
+EMP0031,31.0,Female,Sales,Sales Executive,56109.0,3,3,Medium,Good,Yes,38.0,7.0,3,Master,Divorced,Yes,2024-06-03
+EMP0032,22.0,Female,Finance,Accountant,65980.0,1,1,High,Good,No,15.0,39.0,4,Bachelor,Single,No,2019-12-12
+EMP0033,47.0,Female,Finance,Accountant,101702.0,23,5,Very High,Good,No,9.0,64.0,4,Diploma,Married,No,2016-11-18
+EMP0034,35.0,Male,Finance,Accountant,75708.0,7,5,Very High,Good,No,35.0,11.0,3,PhD,Married,No,2025-07-19
+EMP0035,26.0,Female,HR,HR Manager,45366.0,5,0,Medium,Fair,Yes,17.0,52.0,2,Diploma,Divorced,No,2019-11-21
+EMP0036,29.0,Male,Marketing,Brand Manager,55323.0,2,1,High,Excellent,Yes,38.0,36.0,3,Diploma,Married,No,2019-06-13
+EMP0037,29.0,Male,Marketing,Brand Manager,50018.0,0,0,High,Poor,No,28.0,51.0,3,Bachelor,Married,No,2025-12-29
+EMP0038,49.0,Female,Marketing,Marketing Executive,64997.0,5,5,High,Good,Yes,16.0,16.0,4,Bachelor,Married,No,2021-01-07
+EMP0039,58.0,Male,HR,Recruiter,73290.0,24,10,Medium,Good,No,34.0,29.0,3,High School,Divorced,No,2021-03-13
+EMP0040,57.0,Female,Finance,Accountant,90417.0,15,15,Medium,Good,No,36.0,72.0,3,Bachelor,Divorced,No,2023-04-12
+EMP0041,44.0,Male,Operations,Operations Manager,88611.0,22,14,Medium,Fair,Yes,14.0,66.0,3,Bachelor,Divorced,No,2019-02-25
+EMP0042,40.0,Female,Operations,Coordinator,54145.0,3,1,High,Fair,No,9.0,67.0,3,Diploma,Single,No,2016-03-22
+EMP0043,52.0,Male,Operations,Operations Manager,104930.0,30,14,Very High,Fair,No,,11.0,3,Diploma,Divorced,No,2026-01-11
+EMP0044,37.0,Female,IT,Software Engineer,77089.0,3,3,High,Good,No,37.0,12.0,3,Bachelor,Divorced,No,2024-08-13
+EMP0045,35.0,Male,Sales,Sales Executive,50013.0,4,0,Low,Good,Yes,15.0,41.0,3,Master,Divorced,No,2021-07-13
+EMP0046,36.0,Female,Finance,Financial Analyst,68440.0,8,3,Very High,Excellent,No,39.0,77.0,4,Master,Married,No,2018-09-21
+EMP0047,41.0,Male,Sales,Sales Representative,75535.0,12,4,Low,Good,No,6.0,34.0,3,PhD,Divorced,No,2020-08-13
+EMP0048,39.0,Male,Operations,Operations Executive,80752.0,18,1,Medium,Excellent,No,31.0,49.0,3,Bachelor,Married,No,2026-01-11
+EMP0049,32.0,Female,Marketing,Marketing Executive,58792.0,5,3,High,Poor,No,8.0,56.0,3,Master,Single,Yes,2020-08-29
+EMP0050,51.0,Female,Marketing,Brand Manager,72086.0,13,0,High,Good,No,29.0,67.0,4,Diploma,Divorced,No,2017-12-09
+EMP0051,32.0,Female,Operations,Operations Executive,58960.0,4,4,High,Fair,No,19.0,70.0,3,Master,Married,No,2018-06-15
+EMP0052,37.0,Female,Finance,Accountant,77228.0,14,8,High,Fair,Yes,33.0,39.0,4,Master,Married,Yes,2024-04-22
+EMP0053,59.0,Male,Marketing,Digital Marketer,117358.0,31,4,High,Good,No,37.0,54.0,3,Diploma,Married,No,2019-03-26
+EMP0054,52.0,Male,Sales,Sales Representative,84379.0,24,12,Very High,Fair,No,34.0,63.0,3,High School,Single,No,2024-11-15
+EMP0055,31.0,Female,Finance,Finance Manager,57288.0,1,1,Low,Fair,No,32.0,74.0,3,High School,Single,No,2023-07-11
+EMP0056,40.0,Male,HR,HR Manager,51228.0,7,1,Low,Fair,No,21.0,12.0,4,Bachelor,Married,Yes,2015-08-26
+EMP0057,37.0,Female,Finance,Financial Analyst,98914.0,16,13,Low,Excellent,No,38.0,23.0,3,Diploma,Divorced,No,2020-05-26
+EMP0058,38.0,Female,IT,ML Engineer,71101.0,0,0,Very High,Excellent,No,30.0,43.0,3,Diploma,Married,No,2024-07-07
+EMP0059,37.0,Male,Finance,Financial Analyst,82637.0,12,9,Low,Excellent,Yes,39.0,68.0,4,,Married,Yes,2015-03-08
+EMP0060,44.0,Female,HR,HR Manager,56403.0,7,3,High,Excellent,No,29.0,9.0,4,Bachelor,Divorced,No,2015-11-19
+EMP0061,40.0,Female,HR,HR Executive,53879.0,10,6,Very High,Good,Yes,31.0,42.0,4,Master,Married,No,2018-09-09
+EMP0062,26.0,Female,Sales,Sales Representative,55869.0,1,0,High,Poor,No,17.0,79.0,3,Bachelor,Divorced,No,2025-03-14
+EMP0063,36.0,Female,IT,Software Engineer,111507.0,15,0,High,Good,No,27.0,19.0,3,Diploma,Single,No,2025-05-31
+EMP0064,29.0,Female,IT,ML Engineer,64522.0,1,0,Very High,Good,No,7.0,67.0,3,Bachelor,Married,No,2018-06-19
+EMP0065,45.0,Male,Sales,Account Manager,56528.0,6,3,High,Good,No,26.0,40.0,3,Diploma,Single,No,2023-01-17
+EMP0066,35.0,Male,Finance,Financial Analyst,74569.0,10,10,Very High,Good,Yes,15.0,47.0,3,Master,Divorced,No,2019-08-25
+EMP0067,,Female,Sales,Sales Representative,56508.0,2,2,Low,Poor,Yes,2.0,27.0,4,Bachelor,Single,No,2020-05-03
+EMP0068,,Female,Marketing,Digital Marketer,65569.0,7,1,Low,Good,No,30.0,8.0,4,High School,Married,No,2015-12-22
+EMP0069,28.0,Female,Finance,Accountant,,7,7,Low,Fair,Yes,39.0,72.0,4,Bachelor,Divorced,No,2022-04-17
+EMP0070,28.0,Female,Operations,Operations Manager,54478.0,1,0,High,Good,No,21.0,37.0,3,Bachelor,Single,No,2022-01-04
+EMP0071,26.0,Male,Marketing,Digital Marketer,50075.0,0,0,High,Good,Yes,27.0,50.0,4,Master,Married,No,2022-05-24
+EMP0072,40.0,Male,Marketing,Marketing Executive,81177.0,19,9,High,Fair,No,18.0,78.0,3,Diploma,Married,No,2023-03-31
+EMP0073,57.0,Female,Operations,Coordinator,49214.0,1,1,Very High,Good,Yes,5.0,23.0,4,Master,Single,Yes,2018-03-19
+EMP0074,55.0,Male,Sales,Account Manager,,13,6,High,Good,Yes,10.0,25.0,3,Master,Single,No,2016-11-26
+EMP0075,39.0,Female,Marketing,Marketing Executive,79909.0,14,10,Medium,Good,No,38.0,67.0,3,Bachelor,Married,No,2017-06-27
+EMP0076,47.0,Female,Sales,Sales Executive,66434.0,19,1,Low,Fair,Yes,28.0,27.0,3,Diploma,Divorced,Yes,2015-03-05
+EMP0077,54.0,Female,Marketing,Marketing Executive,101405.0,22,2,Medium,Poor,No,27.0,42.0,3,Diploma,Single,No,2024-08-17
+EMP0078,51.0,Female,IT,Data Analyst,103035.0,26,11,High,Good,No,15.0,47.0,3,Master,Single,No,2021-12-16
+EMP0079,29.0,Male,Operations,Coordinator,72618.0,8,8,,Good,No,17.0,30.0,3,Diploma,Single,No,2017-04-22
+EMP0080,33.0,Female,Marketing,Marketing Executive,77133.0,12,10,Medium,Excellent,No,10.0,61.0,4,High School,Married,No,2022-04-01
+EMP0081,39.0,Female,Marketing,Digital Marketer,85872.0,18,1,Low,Good,Yes,30.0,79.0,4,Bachelor,Divorced,Yes,2017-01-09
+EMP0082,58.0,Male,Sales,Sales Representative,77060.0,12,5,Medium,Excellent,No,3.0,36.0,5,Master,Married,No,2016-11-21
+EMP0083,32.0,Female,Operations,Coordinator,60242.0,5,2,High,Good,No,,76.0,3,Bachelor,Married,No,2016-06-23
+EMP0084,43.0,Female,IT,Data Analyst,68709.0,2,2,High,Fair,Yes,36.0,53.0,4,Bachelor,Married,No,2016-11-25
+EMP0085,55.0,Male,HR,HR Manager,53666.0,5,5,Medium,Fair,No,15.0,22.0,3,Diploma,Married,No,2025-11-27
+EMP0086,56.0,Female,Sales,Account Manager,116695.0,33,1,Medium,Fair,No,3.0,57.0,3,Bachelor,Divorced,No,2018-09-18
+EMP0087,40.0,Female,HR,Recruiter,71020.0,14,3,Medium,Excellent,Yes,19.0,53.0,4,Bachelor,Married,No,2024-11-18
+EMP0088,60.0,Female,HR,HR Executive,55953.0,8,4,Very High,Good,No,6.0,25.0,3,Bachelor,Divorced,No,2017-10-18
+EMP0089,27.0,Male,HR,Recruiter,37351.0,1,1,Medium,Good,No,21.0,17.0,3,Master,Divorced,Yes,2020-01-14
+EMP0090,30.0,Female,IT,Data Analyst,71404.0,0,0,Medium,Good,No,14.0,24.0,4,Bachelor,Divorced,No,2015-06-05
+EMP0091,49.0,Male,Operations,Coordinator,54992.0,3,2,High,Good,Yes,33.0,78.0,3,Diploma,Single,Yes,2026-03-18
+EMP0092,22.0,Male,IT,ML Engineer,69193.0,1,0,High,Good,Yes,25.0,65.0,4,High School,Married,No,2026-05-19
+EMP0093,23.0,Female,IT,System Administrator,65856.0,1,0,High,Good,No,35.0,48.0,4,Master,Single,No,2015-12-30
+EMP0094,52.0,Female,Marketing,Digital Marketer,69350.0,11,2,Medium,Poor,No,20.0,,4,Bachelor,Divorced,Yes,2015-12-10
+EMP0095,24.0,Female,Finance,Accountant,66056.0,1,1,Medium,Fair,No,25.0,48.0,5,PhD,Married,No,2023-12-21
+EMP0096,45.0,Male,Marketing,Digital Marketer,76816.0,16,8,Very High,Fair,No,21.0,42.0,3,Bachelor,Divorced,No,2017-04-20
+EMP0097,32.0,Male,Marketing,Digital Marketer,71434.0,11,7,Medium,Excellent,Yes,26.0,51.0,5,Bachelor,Divorced,No,2016-04-14
+EMP0098,23.0,Female,Marketing,Marketing Executive,45068.0,0,0,Medium,Good,Yes,24.0,52.0,4,Bachelor,Single,No,2018-06-10
+EMP0099,55.0,Female,Operations,Operations Executive,98031.0,23,12,Low,Fair,Yes,17.0,62.0,5,Diploma,Divorced,No,2017-08-22
+EMP0100,34.0,Female,IT,ML Engineer,68757.0,1,0,Very High,Excellent,Yes,5.0,75.0,4,Bachelor,Married,No,2022-03-03
+EMP0101,33.0,Female,HR,HR Manager,65565.0,12,5,Low,Good,Yes,36.0,,3,Bachelor,Single,Yes,2023-04-11
+EMP0102,47.0,Female,Sales,Sales Representative,96802.0,22,15,Low,Excellent,No,34.0,49.0,4,Diploma,Divorced,No,2025-02-03
+EMP0103,33.0,Male,Marketing,Brand Manager,76270.0,12,2,Low,Fair,No,23.0,71.0,3,Master,Single,Yes,2022-03-28
+EMP0104,57.0,Female,IT,Data Analyst,107121.0,17,4,High,Good,No,37.0,10.0,3,Master,Single,No,2018-11-03
+EMP0105,58.0,Female,Sales,Sales Executive,,16,6,Very High,Good,No,16.0,56.0,2,Bachelor,Single,No,2021-10-10
+EMP0106,32.0,Female,Marketing,Marketing Executive,65946.0,7,6,Medium,Good,Yes,9.0,52.0,4,Bachelor,Single,No,2022-09-30
+EMP0107,51.0,Female,IT,Data Analyst,70421.0,3,2,Very High,Excellent,Yes,37.0,45.0,3,Diploma,Single,No,2018-08-01
+EMP0108,51.0,Male,Finance,Finance Manager,83649.0,15,9,Medium,Fair,Yes,19.0,68.0,3,Bachelor,Divorced,No,2016-02-03
+EMP0109,40.0,Male,Marketing,Digital Marketer,74200.0,17,0,Medium,Good,Yes,24.0,75.0,3,Bachelor,Married,Yes,2016-02-24
+EMP0110,57.0,Female,Operations,Operations Manager,71455.0,17,3,Medium,Excellent,No,33.0,10.0,4,High School,Single,No,2019-06-19
+EMP0111,52.0,Female,Marketing,Digital Marketer,128422.0,29,4,High,Fair,No,33.0,70.0,3,Bachelor,Divorced,No,2021-09-17
+EMP0112,52.0,Female,Operations,Operations Manager,57917.0,1,1,Medium,Excellent,Yes,17.0,79.0,3,Bachelor,Divorced,No,2015-08-07
+EMP0113,52.0,Male,Sales,Account Manager,76695.0,10,8,Low,Good,No,2.0,61.0,4,Bachelor,Single,Yes,2017-06-19
+EMP0114,35.0,Female,Finance,Finance Manager,72438.0,6,4,Low,Fair,No,34.0,53.0,4,Bachelor,Single,Yes,2022-04-16
+EMP0115,43.0,Female,Finance,Finance Manager,89592.0,17,11,Medium,Fair,No,14.0,67.0,5,Bachelor,Married,No,2021-09-04
+EMP0116,39.0,Female,Operations,Coordinator,77451.0,9,1,,Fair,No,3.0,41.0,5,PhD,Single,No,2018-04-14
+EMP0117,38.0,Male,IT,ML Engineer,97760.0,15,6,High,Fair,No,4.0,72.0,5,Diploma,Single,No,2020-05-14
+EMP0118,48.0,Female,Sales,Sales Executive,65210.0,10,7,High,Excellent,No,13.0,41.0,2,Bachelor,Divorced,No,2025-09-01
+EMP0119,58.0,Female,Sales,Sales Executive,72826.0,14,8,High,Excellent,No,12.0,42.0,3,Master,Single,No,2023-11-27
+EMP0120,43.0,Female,IT,Software Engineer,89398.0,9,7,Very High,Good,No,11.0,63.0,5,Bachelor,Divorced,No,2017-07-11
+EMP0121,43.0,Male,HR,HR Executive,52230.0,9,9,Medium,Good,No,12.0,22.0,4,Bachelor,Single,No,2023-12-28
+EMP0122,46.0,Male,Sales,Sales Representative,57622.0,7,7,Low,Good,Yes,30.0,44.0,4,Diploma,Divorced,No,2016-05-23
+EMP0123,41.0,Female,Operations,Coordinator,60926.0,3,2,Medium,Good,Yes,36.0,65.0,5,Master,Divorced,No,2023-05-19
+EMP0124,,Male,HR,HR Executive,54223.0,5,4,High,Poor,No,37.0,73.0,3,Diploma,Married,No,2026-05-03
+EMP0125,29.0,Female,Operations,Operations Manager,,3,3,Medium,Good,No,20.0,7.0,4,Bachelor,Single,No,2016-04-17
+EMP0126,59.0,Male,Marketing,Marketing Executive,56912.0,4,0,Low,Excellent,No,19.0,57.0,4,Diploma,Single,No,2025-08-03
+EMP0127,48.0,Female,Marketing,Brand Manager,80545.0,11,6,Low,Excellent,No,8.0,27.0,3,PhD,Married,No,2017-12-25
+EMP0128,36.0,Male,Operations,Operations Executive,52585.0,0,0,High,Excellent,No,18.0,29.0,4,Master,Divorced,No,2022-10-06
+EMP0129,48.0,Male,Sales,Sales Executive,75524.0,19,0,Medium,Good,Yes,26.0,61.0,4,Diploma,Single,No,2020-06-27
+EMP0130,54.0,Female,Sales,Sales Executive,88046.0,18,7,High,Fair,No,20.0,40.0,4,High School,Divorced,No,2019-12-16
+EMP0131,49.0,Female,Marketing,Marketing Executive,70674.0,17,15,High,Fair,No,25.0,28.0,4,Master,Married,No,2018-05-07
+EMP0132,41.0,Male,HR,HR Executive,49486.0,4,3,High,Good,No,29.0,52.0,3,High School,Divorced,No,2022-05-29
+EMP0133,39.0,Female,HR,HR Executive,74134.0,12,10,High,Good,Yes,14.0,47.0,3,Bachelor,Single,No,2019-11-13
+EMP0134,29.0,Female,HR,HR Executive,63589.0,7,3,High,Good,Yes,17.0,51.0,5,Bachelor,Married,No,2023-01-22
+EMP0135,52.0,Female,Finance,Financial Analyst,94306.0,20,6,Medium,Fair,No,10.0,30.0,4,Bachelor,Married,No,2024-05-13
+EMP0136,53.0,Male,Operations,Operations Executive,103054.0,21,8,Medium,Good,No,35.0,12.0,4,Bachelor,Single,No,2025-12-14
+EMP0137,22.0,Female,Marketing,Marketing Executive,49282.0,1,0,Medium,Good,Yes,2.0,5.0,3,Bachelor,Married,Yes,2025-11-02
+EMP0138,55.0,Male,Sales,Sales Executive,69223.0,17,9,High,Excellent,No,16.0,29.0,4,Bachelor,Married,No,2017-02-28
+EMP0139,47.0,Male,IT,System Administrator,71582.0,2,1,Medium,Good,No,26.0,53.0,5,Bachelor,Married,No,2015-09-17
+EMP0140,22.0,Male,Sales,Account Manager,53849.0,0,0,High,Excellent,No,14.0,77.0,4,Bachelor,Single,Yes,2015-12-15
+EMP0141,39.0,Male,Sales,Account Manager,80572.0,17,1,High,Good,Yes,20.0,25.0,5,Bachelor,Divorced,No,2023-12-07
+EMP0142,56.0,Male,Finance,Finance Manager,94157.0,21,12,High,Excellent,No,5.0,48.0,4,,Divorced,No,2024-10-20
+EMP0143,42.0,Male,Operations,Operations Manager,53038.0,0,0,Medium,Fair,Yes,40.0,42.0,4,Master,Divorced,No,2023-07-11
+EMP0144,39.0,Female,Sales,Sales Executive,52519.0,4,3,Low,Poor,No,7.0,21.0,3,High School,Married,Yes,2023-01-27
+EMP0145,57.0,Female,Finance,Finance Manager,95582.0,32,13,High,Good,Yes,27.0,54.0,4,Master,Divorced,No,2015-04-12
+EMP0146,58.0,Female,Operations,Operations Executive,113084.0,33,5,Medium,Poor,Yes,31.0,14.0,3,Bachelor,Single,No,2024-06-11
+EMP0147,53.0,Female,Marketing,Brand Manager,62247.0,12,7,Medium,Good,Yes,22.0,60.0,5,Master,Divorced,No,2022-05-23
+EMP0148,41.0,Male,Operations,Operations Executive,68958.0,10,9,Very High,Fair,Yes,21.0,53.0,5,Bachelor,Married,No,2026-01-05
+EMP0149,58.0,Female,IT,Software Engineer,90751.0,12,9,Very High,Good,No,5.0,57.0,4,Bachelor,Single,No,2024-10-31
+EMP0150,37.0,Male,Marketing,Digital Marketer,72456.0,8,2,High,Good,No,24.0,73.0,3,Bachelor,Single,No,2024-05-19
+EMP0151,44.0,Male,Sales,Sales Executive,320000.0,5,5,High,Excellent,No,1.0,17.0,4,Bachelor,Divorced,No,2024-08-27
+EMP0152,57.0,Male,Marketing,Brand Manager,76932.0,14,7,High,Fair,No,19.0,58.0,4,Master,Single,No,2025-10-29
+EMP0153,31.0,Female,Sales,Account Manager,56970.0,5,2,Medium,Poor,No,5.0,43.0,4,High School,Divorced,No,2025-02-23
+EMP0154,43.0,Female,Sales,Sales Executive,82852.0,20,3,Medium,Good,Yes,12.0,28.0,3,Bachelor,Married,No,2020-03-14
+EMP0155,34.0,Male,Finance,Financial Analyst,64044.0,7,6,High,Excellent,No,24.0,46.0,3,Diploma,Single,No,2017-04-13
+EMP0156,55.0,Male,IT,ML Engineer,,20,12,High,Good,No,9.0,45.0,3,Diploma,Married,No,2021-09-02
+EMP0157,45.0,Male,Sales,Sales Executive,95776.0,22,4,Medium,Fair,No,32.0,41.0,3,Diploma,Married,No,2018-11-20
+EMP0158,25.0,Female,Finance,Finance Manager,56620.0,2,0,High,Good,Yes,29.0,67.0,3,Diploma,Divorced,No,2026-01-11
+EMP0159,40.0,Male,Sales,Sales Executive,50468.0,1,1,High,Good,Yes,37.0,19.0,4,Bachelor,Divorced,No,2026-06-16
+EMP0160,50.0,Female,IT,Software Engineer,96867.0,17,6,Medium,Excellent,No,6.0,61.0,4,Master,Single,No,2020-11-22
+EMP0161,59.0,Male,HR,HR Executive,78953.0,22,13,Medium,Poor,Yes,21.0,42.0,3,Bachelor,Married,Yes,2021-04-21
+EMP0162,28.0,Female,Operations,Coordinator,52185.0,2,1,Very High,Fair,No,32.0,23.0,3,Bachelor,Married,No,2020-07-20
+EMP0163,46.0,Female,Marketing,Digital Marketer,90976.0,14,1,High,Fair,No,32.0,46.0,3,Bachelor,Divorced,No,2023-04-12
+EMP0164,51.0,Female,Sales,Account Manager,79616.0,20,11,Medium,Fair,No,36.0,78.0,3,Diploma,Married,No,2021-05-12
+EMP0165,24.0,Female,IT,Software Engineer,62035.0,0,0,Medium,Excellent,No,11.0,40.0,3,High School,Married,No,2017-12-16
+EMP0166,45.0,Male,IT,Software Engineer,93919.0,21,5,High,Good,No,14.0,66.0,4,High School,Divorced,No,2017-02-18
+EMP0167,50.0,Male,HR,HR Manager,48387.0,0,0,High,Good,Yes,,45.0,5,Bachelor,Married,Yes,2017-01-01
+EMP0168,30.0,Female,HR,Recruiter,48800.0,2,0,Medium,Good,Yes,40.0,61.0,4,Master,Single,No,2018-05-25
+EMP0169,29.0,Male,Sales,Sales Executive,57626.0,6,2,High,Fair,No,20.0,31.0,3,Bachelor,Divorced,No,2021-05-23
+EMP0170,47.0,Female,HR,HR Manager,58318.0,9,0,High,Poor,No,21.0,21.0,3,Bachelor,Divorced,No,2015-04-09
+EMP0171,56.0,Female,Finance,Accountant,65112.0,11,7,Medium,Excellent,No,33.0,58.0,2,Bachelor,Married,No,2023-12-05
+EMP0172,56.0,Male,Sales,Account Manager,101481.0,34,4,Medium,Excellent,Yes,20.0,60.0,4,Master,Single,No,2023-10-06
+EMP0173,27.0,Male,Sales,Sales Executive,56415.0,3,0,High,Good,No,11.0,68.0,3,PhD,Divorced,No,2018-01-29
+EMP0174,38.0,Female,Operations,Coordinator,64579.0,5,2,Very High,Good,No,34.0,13.0,3,Bachelor,Divorced,No,2024-08-18
+EMP0175,53.0,Male,Marketing,Marketing Executive,89262.0,29,11,Medium,Good,No,33.0,5.0,3,High School,Single,No,2017-08-02
+EMP0176,52.0,Male,HR,HR Executive,72593.0,23,12,High,Excellent,No,21.0,36.0,5,Bachelor,Divorced,No,2024-05-28
+EMP0177,26.0,Male,IT,System Administrator,74001.0,4,2,Medium,Good,No,30.0,41.0,3,Master,Married,No,2023-12-29
+EMP0178,57.0,Male,IT,Software Engineer,119982.0,29,0,High,Fair,Yes,35.0,36.0,4,Diploma,Married,No,2026-01-24
+EMP0179,56.0,Female,Sales,Sales Executive,81515.0,22,0,High,Fair,No,32.0,12.0,3,PhD,Single,No,2020-05-05
+EMP0180,27.0,Female,Marketing,Digital Marketer,49767.0,0,0,Very High,Poor,No,5.0,80.0,3,Bachelor,Married,Yes,2017-12-29
+EMP0181,37.0,Male,Marketing,Marketing Executive,72725.0,9,4,Medium,Good,No,38.0,250.0,4,Diploma,Single,No,2019-07-19
+EMP0182,42.0,Female,Finance,Accountant,85731.0,13,1,Medium,Fair,No,,10.0,3,Diploma,Married,No,2018-07-15
+EMP0183,37.0,Male,HR,HR Executive,60563.0,11,6,Very High,Poor,No,7.0,64.0,3,Diploma,Single,No,2025-02-21
+EMP0184,25.0,Male,Sales,Sales Executive,55100.0,1,0,Very High,Poor,No,5.0,30.0,4,Master,Married,No,2016-09-06
+EMP0185,43.0,Male,HR,HR Executive,42261.0,3,0,High,Good,Yes,23.0,32.0,4,Master,Married,Yes,2024-07-27
+EMP0186,31.0,Male,IT,ML Engineer,68173.0,0,0,Low,Fair,No,35.0,7.0,4,PhD,Divorced,Yes,2019-06-22
+EMP0187,56.0,Male,IT,ML Engineer,141329.0,31,11,Low,Good,Yes,31.0,72.0,3,Bachelor,Divorced,Yes,2021-04-20
+EMP0188,28.0,Female,HR,HR Executive,48978.0,3,1,Low,Excellent,No,12.0,27.0,5,Diploma,Married,Yes,2023-09-17
+EMP0189,44.0,Female,Marketing,Brand Manager,86860.0,18,0,Medium,Excellent,No,12.0,67.0,4,High School,Single,No,2026-01-15
+EMP0190,36.0,Male,HR,HR Manager,40435.0,0,0,Low,Good,No,2.0,23.0,3,Bachelor,Single,No,2022-04-04
+EMP0191,45.0,Female,Sales,Account Manager,53621.0,2,1,Low,Fair,Yes,12.0,76.0,3,Bachelor,Divorced,No,2025-12-05
+EMP0192,75.0,Male,IT,Data Analyst,92133.0,11,6,High,Excellent,No,12.0,45.0,3,Master,Divorced,No,2023-10-13
+EMP0193,58.0,Female,HR,HR Manager,49353.0,6,3,Very High,Fair,No,29.0,6.0,3,Bachelor,Single,No,2016-12-27
+EMP0194,44.0,Female,Marketing,Marketing Executive,53404.0,8,1,Very High,Excellent,No,35.0,53.0,4,Diploma,Married,No,2023-06-30
+EMP0195,,Female,Operations,Coordinator,,5,3,Medium,Excellent,No,11.0,14.0,3,Bachelor,Single,No,2018-10-25
+EMP0196,23.0,Female,IT,ML Engineer,77020.0,1,0,Medium,Excellent,No,20.0,35.0,3,High School,Married,No,2020-12-13
+EMP0197,53.0,Male,Operations,Coordinator,62504.0,9,0,High,Good,No,11.0,42.0,3,PhD,Married,No,2015-07-30
+EMP0198,47.0,Female,Sales,Sales Representative,67623.0,15,15,Medium,Good,No,29.0,64.0,3,,Married,No,2016-01-01
+EMP0199,31.0,Female,Operations,Operations Executive,69696.0,10,1,Very High,Good,Yes,35.0,65.0,4,Bachelor,Single,No,2023-09-07
+EMP0200,27.0,Male,Finance,Accountant,66042.0,3,0,High,Good,No,11.0,32.0,4,Master,Single,No,2025-01-26
+EMP0201,27.0,Male,Sales,Sales Representative,61541.0,5,3,Medium,Excellent,No,25.0,76.0,4,Bachelor,Married,No,2016-07-02
+EMP0202,22.0,Female,IT,ML Engineer,64499.0,1,0,High,Excellent,Yes,35.0,49.0,4,Master,Married,No,2017-04-07
+EMP0203,53.0,Male,Finance,Finance Manager,101072.0,30,1,High,Good,No,4.0,65.0,4,Master,Married,No,2022-06-08
+EMP0204,41.0,Female,Sales,Sales Representative,73915.0,9,4,Very High,Fair,No,18.0,58.0,3,Bachelor,Single,No,2024-12-08
+EMP0205,35.0,Female,HR,Recruiter,75601.0,14,13,Medium,Poor,No,33.0,56.0,4,Diploma,Divorced,No,2016-06-21
+EMP0206,33.0,Female,Operations,Operations Executive,53041.0,3,1,Medium,Fair,Yes,8.0,8.0,3,Diploma,Married,No,2025-05-30
+EMP0207,33.0,Male,Operations,Operations Manager,61014.0,7,5,High,Poor,No,37.0,32.0,3,Master,Divorced,Yes,2016-02-11
+EMP0208,35.0,Male,HR,HR Manager,44332.0,4,3,High,Good,No,15.0,37.0,5,Bachelor,Married,No,2018-11-19
+EMP0209,39.0,Male,Marketing,Brand Manager,75402.0,13,6,High,Excellent,Yes,33.0,52.0,4,Bachelor,Divorced,No,2017-04-18
+EMP0210,41.0,Male,Operations,Operations Manager,54499.0,3,3,Very High,Fair,No,10.0,71.0,4,Master,Single,No,2021-09-13
+EMP0211,42.0,Female,Operations,Operations Manager,82030.0,21,4,Very High,Good,No,15.0,73.0,3,Bachelor,Married,No,2019-04-05
+EMP0212,54.0,Female,Marketing,Digital Marketer,90484.0,19,5,High,Good,Yes,6.0,33.0,4,,Divorced,No,2019-02-08
+EMP0213,43.0,Female,IT,ML Engineer,91206.0,11,4,Low,Good,No,,69.0,3,Diploma,Divorced,No,2016-08-06
+EMP0214,41.0,Female,Finance,Finance Manager,71854.0,13,0,Very High,Excellent,No,12.0,15.0,3,Bachelor,Divorced,No,2018-03-19
+EMP0215,25.0,Male,HR,Recruiter,38430.0,0,0,High,Good,No,40.0,60.0,3,Bachelor,Married,No,2016-12-22
+EMP0216,46.0,Male,Finance,Accountant,53267.0,0,0,Very High,Good,No,16.0,33.0,5,Bachelor,Married,No,2015-05-27
+EMP0217,28.0,Female,IT,Data Analyst,79445.0,6,4,Medium,Fair,Yes,9.0,48.0,4,PhD,Married,No,2022-07-30
+EMP0218,32.0,Male,IT,Data Analyst,73677.0,6,0,High,Good,No,25.0,37.0,3,Master,Divorced,No,2023-03-23
+EMP0219,25.0,Male,Sales,Account Manager,51300.0,0,0,Low,Fair,Yes,20.0,58.0,3,Bachelor,Divorced,No,2019-08-11
+EMP0220,60.0,Female,Operations,Operations Manager,64693.0,8,6,Low,Fair,No,34.0,30.0,3,Bachelor,Married,Yes,2019-06-25
+EMP0221,24.0,Male,IT,Data Analyst,71968.0,3,1,Low,Fair,Yes,6.0,70.0,2,High School,Divorced,No,2026-01-30
+EMP0222,36.0,Female,Sales,Sales Representative,71966.0,14,4,Very High,Excellent,Yes,8.0,17.0,4,Master,Single,No,2022-01-05
+EMP0223,32.0,Female,Sales,Sales Executive,60667.0,5,2,Medium,Fair,Yes,18.0,54.0,4,Bachelor,Married,Yes,2023-12-23
+EMP0224,32.0,Female,Finance,Finance Manager,65153.0,1,0,High,Excellent,Yes,23.0,8.0,3,Master,Divorced,No,2019-01-24
+EMP0225,53.0,Female,HR,Recruiter,50467.0,7,6,Low,Excellent,Yes,34.0,71.0,4,,Divorced,No,2020-01-09
+EMP0226,37.0,Female,Sales,Sales Representative,72255.0,15,11,Very High,Poor,No,32.0,26.0,4,High School,Married,No,2018-07-09
+EMP0227,43.0,Male,IT,Data Analyst,81552.0,8,0,High,Poor,No,32.0,62.0,3,Bachelor,Married,No,2025-01-18
+EMP0228,23.0,Male,Marketing,Brand Manager,43587.0,0,0,Low,Good,No,30.0,48.0,2,Bachelor,Single,No,2021-10-31
+EMP0229,43.0,Female,HR,Recruiter,79777.0,17,15,High,Poor,No,7.0,10.0,3,Master,Married,No,2021-07-19
+EMP0230,48.0,Male,HR,HR Manager,45562.0,3,2,Medium,Good,Yes,27.0,10.0,5,Master,Divorced,No,2022-07-31
+EMP0231,50.0,Male,Operations,Operations Executive,86944.0,14,10,High,Poor,Yes,38.0,27.0,4,Master,Single,No,2025-10-31
+EMP0232,60.0,Male,Sales,Sales Representative,91117.0,20,12,Medium,Excellent,No,9.0,57.0,4,Bachelor,Divorced,No,2025-02-26
+EMP0233,57.0,Female,Operations,Operations Manager,80655.0,20,6,Medium,Good,No,8.0,50.0,3,Bachelor,Divorced,No,2018-12-27
+EMP0234,48.0,Male,Operations,Coordinator,101608.0,21,9,Medium,Poor,Yes,19.0,37.0,3,Diploma,Single,Yes,2020-12-27
+EMP0235,35.0,Male,Marketing,Digital Marketer,64068.0,12,8,Very High,Good,No,33.0,41.0,3,Bachelor,Single,No,2023-09-21
+EMP0236,48.0,Female,Finance,Accountant,109131.0,25,10,High,Good,Yes,38.0,74.0,3,Master,Single,No,2020-01-22
+EMP0237,40.0,Male,Marketing,Marketing Executive,64991.0,14,2,Low,Poor,No,11.0,79.0,4,Master,Single,Yes,2020-12-04
+EMP0238,,Male,IT,ML Engineer,69779.0,0,0,High,Good,Yes,21.0,72.0,5,Diploma,Single,No,2023-01-12
+EMP0239,54.0,Male,Operations,Operations Executive,76918.0,10,6,Very High,Good,No,40.0,72.0,3,Bachelor,Divorced,No,2021-08-01
+EMP0240,29.0,Male,Marketing,Marketing Executive,66279.0,5,3,Medium,Poor,No,25.0,,5,Bachelor,Married,No,2023-07-22
+EMP0241,45.0,Male,Sales,Account Manager,75854.0,16,14,Medium,Poor,Yes,14.0,32.0,4,Master,Married,Yes,2015-03-02
+EMP0242,56.0,Male,Sales,Sales Executive,81267.0,27,2,Low,Poor,No,17.0,57.0,3,Bachelor,Divorced,No,2016-07-31
+EMP0243,42.0,Female,Finance,Accountant,58762.0,0,0,Low,Good,Yes,33.0,18.0,4,Bachelor,Divorced,Yes,2016-08-17
+EMP0244,40.0,Male,IT,Software Engineer,101595.0,14,6,High,Fair,No,20.0,52.0,4,PhD,Single,No,2021-08-13
+EMP0245,31.0,Male,Operations,Coordinator,55593.0,1,0,Very High,Fair,No,27.0,70.0,4,Diploma,Single,No,2022-09-17
+EMP0246,38.0,Male,HR,HR Manager,55419.0,6,0,Very High,Excellent,No,19.0,13.0,5,Bachelor,Single,No,2025-05-06
+EMP0247,53.0,Female,Marketing,Brand Manager,84700.0,21,11,High,Excellent,No,40.0,44.0,3,Bachelor,Single,No,2025-02-08
+EMP0248,45.0,Male,Operations,Coordinator,60529.0,10,6,High,Good,Yes,22.0,66.0,4,Bachelor,Married,No,2023-01-23
+EMP0249,57.0,Male,IT,ML Engineer,75995.0,6,1,Low,Good,No,2.0,69.0,5,Bachelor,Divorced,Yes,2016-09-18
+EMP0250,59.0,Female,Operations,Operations Manager,79546.0,13,0,Medium,Good,No,9.0,64.0,5,Bachelor,Single,No,2020-01-04
+EMP0251,54.0,Female,Finance,Accountant,61209.0,0,0,Medium,Fair,Yes,23.0,10.0,4,Diploma,Married,No,2018-04-12
+EMP0252,38.0,Male,HR,HR Executive,60111.0,11,3,Medium,Good,Yes,21.0,18.0,5,Master,Divorced,No,2016-01-16
+EMP0253,38.0,Female,Marketing,Digital Marketer,87216.0,17,5,Very High,Poor,No,23.0,49.0,4,Bachelor,Married,No,2019-12-31
+EMP0254,54.0,Male,Operations,Operations Executive,61080.0,8,7,Medium,Fair,Yes,27.0,47.0,4,,Married,No,2017-08-27
+EMP0255,52.0,Male,Marketing,Digital Marketer,73494.0,13,9,Low,Good,No,37.0,23.0,2,High School,Married,Yes,2026-07-01
+EMP0256,47.0,Male,HR,HR Manager,70224.0,19,0,Medium,Good,Yes,38.0,28.0,4,Bachelor,Divorced,No,2024-03-19
+EMP0257,43.0,Female,IT,Data Analyst,94853.0,14,9,Low,Fair,Yes,10.0,17.0,3,Diploma,Divorced,No,2026-04-24
+EMP0258,56.0,Female,Operations,Operations Executive,97381.0,32,3,,Poor,No,24.0,10.0,5,Bachelor,Married,No,2024-09-04
+EMP0259,46.0,Female,HR,Recruiter,62769.0,11,9,High,Excellent,No,13.0,5.0,3,Master,Single,No,2024-03-01
+EMP0260,29.0,Female,Operations,Coordinator,71468.0,8,0,Medium,Fair,Yes,35.0,,4,Bachelor,Divorced,No,2020-09-08
+EMP0261,35.0,Male,IT,ML Engineer,81950.0,6,4,Medium,Excellent,Yes,8.0,34.0,4,Bachelor,Divorced,No,2023-12-06
+EMP0262,35.0,Male,HR,HR Executive,63265.0,8,6,High,Fair,No,10.0,65.0,4,Master,Married,No,2015-02-13
+EMP0263,38.0,Male,Sales,Sales Executive,59519.0,7,5,Very High,Good,Yes,32.0,61.0,3,High School,Divorced,No,2016-04-15
+EMP0264,34.0,Female,Operations,Operations Manager,47776.0,0,0,High,Excellent,No,23.0,55.0,3,Bachelor,Single,Yes,2021-03-10
+EMP0265,26.0,Female,Operations,Operations Executive,59991.0,0,0,High,Fair,No,37.0,5.0,3,Bachelor,Married,No,2025-03-14
+EMP0266,57.0,Female,Operations,Operations Executive,57778.0,4,4,Very High,Excellent,No,25.0,77.0,4,Bachelor,Single,No,2020-08-11
+EMP0267,51.0,Female,IT,ML Engineer,123140.0,28,0,High,Fair,Yes,23.0,71.0,3,Bachelor,Divorced,No,2022-01-30
+EMP0268,40.0,Male,IT,Data Analyst,65045.0,2,1,,Fair,No,32.0,30.0,3,Diploma,Single,No,2019-02-06
+EMP0269,36.0,Male,IT,Data Analyst,83968.0,6,6,Low,Excellent,No,35.0,10.0,3,Master,Married,No,2026-01-18
+EMP0270,53.0,Female,Operations,Operations Manager,84279.0,17,15,Medium,Good,No,35.0,9.0,3,Bachelor,Married,No,2024-06-28
+EMP0271,51.0,Male,Marketing,Marketing Executive,59830.0,3,3,Medium,Fair,Yes,36.0,38.0,4,Diploma,Married,No,2020-10-28
+EMP0272,45.0,Male,Operations,Operations Manager,58789.0,5,3,Medium,Good,No,7.0,39.0,4,Master,Divorced,No,2017-12-10
+EMP0273,34.0,Female,Finance,Accountant,60761.0,2,2,Medium,Excellent,No,20.0,37.0,3,Bachelor,Divorced,No,2022-01-30
+EMP0274,28.0,Female,Sales,Sales Representative,56615.0,2,0,,Good,Yes,23.0,400.0,4,Bachelor,Married,Yes,2023-01-30
+EMP0275,34.0,Male,Marketing,Brand Manager,66577.0,9,9,Medium,Good,No,25.0,41.0,3,Bachelor,Single,No,2025-01-09
+EMP0276,43.0,Female,HR,HR Manager,76267.0,13,10,Low,Fair,No,39.0,55.0,5,Bachelor,Married,No,2021-07-14
+EMP0277,48.0,Female,IT,ML Engineer,68283.0,5,1,Very High,Good,No,7.0,17.0,4,High School,Married,No,2018-09-29
+EMP0278,23.0,Female,Operations,Operations Executive,50712.0,1,0,Very High,Good,No,9.0,21.0,3,Bachelor,Single,No,2021-05-16
+EMP0279,44.0,Female,Sales,Sales Executive,75828.0,10,7,Medium,Excellent,No,37.0,60.0,3,Bachelor,Divorced,No,2018-12-21
+EMP0280,44.0,Female,Operations,Operations Manager,72984.0,15,7,Medium,Poor,Yes,19.0,65.0,3,Bachelor,Divorced,No,2018-01-21
+EMP0281,41.0,Male,Finance,Accountant,59781.0,0,0,Medium,Good,Yes,11.0,54.0,2,Master,Single,No,2023-11-08
+EMP0282,49.0,Female,IT,Software Engineer,117686.0,20,7,High,Fair,No,13.0,13.0,4,Diploma,Married,No,2021-01-11
+EMP0283,51.0,Male,Sales,Account Manager,84859.0,19,14,Low,Poor,No,19.0,39.0,3,Diploma,Married,No,2019-03-04
+EMP0284,36.0,Female,Marketing,Marketing Executive,53546.0,2,0,High,Good,Yes,6.0,23.0,3,High School,Married,No,2015-09-17
+EMP0285,52.0,Male,Sales,Account Manager,72221.0,11,3,Very High,Good,No,3.0,30.0,2,Bachelor,Single,No,2024-12-07
+EMP0286,35.0,Female,Operations,Coordinator,63166.0,7,6,High,Good,Yes,13.0,51.0,4,Master,Divorced,Yes,2025-10-17
+EMP0287,37.0,Male,HR,HR Executive,53732.0,13,5,Medium,Fair,No,24.0,16.0,4,Diploma,Married,No,2025-08-29
+EMP0288,43.0,Female,Sales,Account Manager,72264.0,20,1,High,Fair,No,13.0,7.0,4,Bachelor,Married,No,2022-10-16
+EMP0289,38.0,Female,Marketing,Marketing Executive,54255.0,1,1,Medium,Fair,Yes,39.0,75.0,4,Diploma,Divorced,Yes,2025-07-04
+EMP0290,40.0,Male,HR,Recruiter,58047.0,8,8,Medium,Fair,Yes,21.0,13.0,4,Bachelor,Divorced,Yes,2023-03-02
+EMP0291,55.0,Male,Finance,Financial Analyst,130743.0,31,4,Low,Good,Yes,3.0,30.0,4,Diploma,Single,Yes,2017-11-29
+EMP0292,58.0,Female,Sales,Sales Executive,104847.0,24,15,Medium,Good,No,6.0,64.0,3,Master,Single,No,2019-09-06
+EMP0293,45.0,Male,IT,ML Engineer,118541.0,22,1,High,Poor,No,15.0,73.0,4,Bachelor,Single,No,2017-03-06
+EMP0294,37.0,Male,Operations,Coordinator,63517.0,5,4,High,Good,No,11.0,28.0,4,Bachelor,Divorced,No,2024-07-30
+EMP0295,56.0,Male,IT,Data Analyst,120672.0,28,11,Medium,Good,No,180.0,74.0,3,Diploma,Divorced,No,2022-04-03
+EMP0296,45.0,Male,Marketing,Digital Marketer,71185.0,14,7,High,Good,No,20.0,33.0,5,Diploma,Married,No,2021-10-08
+EMP0297,39.0,Female,Sales,Account Manager,64299.0,17,4,Medium,Excellent,No,6.0,78.0,3,Bachelor,Single,No,2020-09-30
+EMP0298,42.0,Female,Marketing,Marketing Executive,89513.0,15,5,High,Poor,No,6.0,,4,Master,Married,No,2015-11-03
+EMP0299,48.0,Male,IT,ML Engineer,117177.0,27,3,Low,Good,No,,74.0,4,Bachelor,Married,No,2021-11-01
+EMP0300,36.0,Male,Operations,Coordinator,60316.0,4,0,Low,Good,No,22.0,15.0,4,Bachelor,Divorced,No,2018-04-27
+EMP0301,47.0,Male,Sales,Account Manager,64349.0,8,1,High,Good,No,36.0,72.0,4,Diploma,Single,No,2023-11-13
+EMP0302,42.0,Male,IT,ML Engineer,101035.0,21,2,Medium,Fair,No,23.0,61.0,3,Bachelor,Married,No,2021-11-02
+EMP0303,34.0,Female,Sales,Sales Executive,67604.0,10,5,High,Fair,No,1.0,48.0,3,Bachelor,Single,No,2018-04-24
+EMP0304,52.0,Male,IT,ML Engineer,73752.0,1,1,High,Fair,No,25.0,79.0,3,Master,Divorced,No,2018-03-03
+EMP0305,32.0,Female,Sales,Sales Representative,52930.0,0,0,Medium,Excellent,No,7.0,7.0,3,Bachelor,Divorced,Yes,2021-01-31
+EMP0306,46.0,Male,Finance,Financial Analyst,87476.0,16,3,Medium,Good,No,16.0,72.0,4,Bachelor,Married,No,2015-06-26
+EMP0307,,Female,Finance,Finance Manager,55822.0,0,0,Very High,Good,No,2.0,76.0,3,Master,Single,No,2020-10-11
+EMP0308,47.0,Male,HR,Recruiter,75917.0,21,4,High,Good,No,28.0,44.0,5,Master,Married,No,2020-05-23
+EMP0309,30.0,Female,Finance,Finance Manager,66036.0,3,1,Low,Good,No,,77.0,3,Master,Married,No,2018-01-12
+EMP0310,56.0,Female,Sales,Account Manager,66704.0,7,2,High,Excellent,No,29.0,40.0,4,Diploma,Single,No,2024-03-22
+EMP0311,33.0,Male,Sales,Sales Executive,49290.0,0,0,Medium,Poor,No,33.0,65.0,4,Master,Married,Yes,2025-09-09
+EMP0312,53.0,Male,HR,Recruiter,84216.0,30,4,Very High,Excellent,Yes,14.0,13.0,3,Diploma,Married,No,2019-12-29
+EMP0313,42.0,Male,Operations,Operations Manager,75875.0,14,14,High,Good,No,29.0,63.0,2,Master,Single,No,2015-11-12
+EMP0314,56.0,Female,HR,HR Manager,99897.0,25,1,Low,Fair,No,30.0,26.0,4,Bachelor,Divorced,No,2021-10-30
+EMP0315,55.0,Female,Sales,Account Manager,60606.0,9,7,High,Excellent,No,,46.0,3,Bachelor,Single,No,2018-01-13
+EMP0316,34.0,Female,Finance,Finance Manager,67293.0,7,1,High,Good,No,24.0,15.0,5,Bachelor,Married,No,2017-07-24
+EMP0317,32.0,Male,Marketing,Brand Manager,55593.0,6,4,High,Good,No,4.0,58.0,5,Bachelor,Divorced,No,2018-03-30
+EMP0318,33.0,Female,Finance,Accountant,51672.0,1,0,Medium,Excellent,No,16.0,,3,Bachelor,Married,No,2015-02-17
+EMP0319,50.0,Male,Finance,Accountant,54965.0,2,2,High,Good,Yes,10.0,12.0,4,Bachelor,Single,No,2016-02-05
+EMP0320,,Female,HR,HR Executive,62004.0,19,10,Medium,Fair,Yes,38.0,51.0,5,Master,Single,No,2018-12-24
+EMP0321,45.0,Male,IT,System Administrator,98716.0,12,1,Low,Good,No,14.0,12.0,3,Diploma,Divorced,Yes,2024-04-12
+EMP0322,27.0,Female,Marketing,Brand Manager,59197.0,3,2,High,Good,No,32.0,28.0,3,Master,Single,No,2026-02-18
+EMP0323,34.0,Male,Marketing,Digital Marketer,50616.0,0,0,High,Good,No,22.0,49.0,3,Bachelor,Divorced,No,2024-04-14
+EMP0324,34.0,Female,HR,HR Executive,66877.0,11,4,High,Good,Yes,26.0,77.0,3,Bachelor,Single,Yes,2022-06-23
+EMP0325,43.0,Female,HR,HR Executive,64584.0,10,10,Medium,Good,No,,12.0,4,Master,Married,No,2022-07-08
+EMP0326,42.0,Male,Operations,Coordinator,82102.0,17,0,Very High,Good,No,22.0,53.0,4,Bachelor,Single,No,2021-04-16
+EMP0327,46.0,Female,Operations,Coordinator,66360.0,5,4,Very High,Good,No,16.0,52.0,3,Bachelor,Married,No,2016-12-12
+EMP0328,41.0,Male,HR,HR Manager,57690.0,5,0,Low,Good,Yes,13.0,48.0,3,Master,Divorced,No,2026-03-20
+EMP0329,42.0,Male,Operations,Operations Manager,65115.0,4,0,Low,Good,No,20.0,10.0,3,Bachelor,Divorced,No,2017-08-06
+EMP0330,51.0,Female,Sales,Sales Representative,88037.0,28,1,Low,Good,No,13.0,29.0,4,,Divorced,No,2019-09-16
+EMP0331,29.0,Female,IT,ML Engineer,70571.0,4,1,High,Fair,Yes,10.0,41.0,5,Bachelor,Single,No,2022-02-22
+EMP0332,43.0,Male,Sales,Sales Representative,64282.0,17,14,Low,Good,Yes,39.0,80.0,5,Bachelor,Divorced,Yes,2023-10-16
+EMP0333,44.0,Male,Marketing,Digital Marketer,69125.0,9,5,Low,Excellent,No,30.0,17.0,4,Bachelor,Divorced,No,2017-12-15
+EMP0334,51.0,Female,Marketing,Brand Manager,70224.0,15,7,Very High,Good,No,30.0,67.0,4,High School,Married,No,2022-05-30
+EMP0335,52.0,Female,Sales,Sales Representative,104143.0,29,5,High,Good,Yes,36.0,14.0,4,Master,Divorced,No,2017-05-26
+EMP0336,59.0,Female,Finance,Accountant,118238.0,26,7,Medium,Fair,No,37.0,48.0,5,Bachelor,Single,No,2024-09-01
+EMP0337,26.0,Female,HR,HR Manager,60584.0,5,5,Medium,Good,No,26.0,13.0,4,Bachelor,Divorced,No,2018-12-14
+EMP0338,42.0,Male,Operations,Operations Manager,69340.0,15,1,Very High,Good,No,29.0,73.0,5,Bachelor,Divorced,No,2018-04-16
+EMP0339,34.0,Male,Operations,Operations Manager,59782.0,3,2,Very High,Excellent,No,38.0,6.0,4,Bachelor,Divorced,No,2022-09-21
+EMP0340,40.0,Male,Finance,Financial Analyst,53194.0,1,1,Very High,Fair,Yes,28.0,80.0,4,Bachelor,Married,Yes,2015-09-13
+EMP0341,47.0,Male,Marketing,Digital Marketer,74252.0,12,6,Medium,Good,No,19.0,21.0,4,Diploma,Single,No,2024-05-10
+EMP0342,31.0,Male,Marketing,Marketing Executive,54733.0,7,6,Very High,Excellent,Yes,30.0,,4,,Married,No,2024-07-19
+EMP0343,36.0,Male,Finance,Accountant,62311.0,5,3,Medium,Good,No,3.0,77.0,4,Bachelor,Married,No,2023-03-26
+EMP0344,52.0,Male,Sales,Account Manager,65469.0,5,1,Medium,Poor,No,31.0,14.0,4,Bachelor,Divorced,No,2016-12-25
+EMP0345,25.0,Female,Operations,Operations Manager,55125.0,2,2,High,Fair,No,11.0,9.0,5,Bachelor,Divorced,No,2021-08-10
+EMP0346,,Female,Marketing,Digital Marketer,90560.0,16,1,High,Fair,No,32.0,15.0,4,Diploma,Single,No,2015-08-12
+EMP0347,30.0,Female,IT,System Administrator,89922.0,9,4,High,Excellent,Yes,12.0,38.0,4,Master,Single,No,2025-01-06
+EMP0348,55.0,Male,Finance,Financial Analyst,55120.0,2,1,High,Good,No,29.0,26.0,4,Diploma,Divorced,No,2023-08-05
+EMP0349,38.0,Female,IT,Software Engineer,72231.0,3,0,High,Good,No,31.0,38.0,3,Diploma,Married,No,2023-07-09
+EMP0350,50.0,Female,Sales,Sales Representative,70839.0,12,10,Very High,Good,No,22.0,39.0,2,Bachelor,Single,No,2024-09-07
+EMP0351,51.0,Male,IT,ML Engineer,130343.0,24,7,High,Fair,Yes,1.0,57.0,3,High School,Single,No,2015-03-11
+EMP0352,44.0,Male,Marketing,Digital Marketer,58168.0,7,4,Low,Good,Yes,8.0,16.0,4,Master,Single,No,2019-11-12
+EMP0353,58.0,Female,Finance,Finance Manager,71497.0,11,1,Low,Good,Yes,17.0,25.0,4,Master,Married,No,2024-07-29
+EMP0354,46.0,Female,Sales,Sales Representative,70596.0,10,0,Medium,Excellent,Yes,7.0,23.0,3,Bachelor,Married,No,2019-01-01
+EMP0355,28.0,Male,HR,HR Manager,45448.0,7,4,Medium,Good,Yes,3.0,54.0,4,Bachelor,Divorced,No,2018-05-04
+EMP0356,58.0,Female,IT,ML Engineer,67144.0,0,0,High,Poor,No,8.0,77.0,4,Bachelor,Married,Yes,2023-08-16
+EMP0357,47.0,Male,IT,System Administrator,70707.0,1,0,High,Good,No,36.0,10.0,3,PhD,Divorced,No,2019-07-22
+EMP0358,46.0,Female,HR,Recruiter,42978.0,3,2,Medium,Poor,No,25.0,13.0,3,Master,Divorced,Yes,2020-05-07
+EMP0359,56.0,Male,IT,ML Engineer,101258.0,28,0,Low,Fair,Yes,38.0,34.0,4,Master,Single,No,2025-04-12
+EMP0360,53.0,Female,Marketing,Marketing Executive,46216.0,1,1,Low,Good,Yes,40.0,26.0,4,Master,Single,No,2017-03-08
+EMP0361,53.0,Female,Sales,Sales Executive,69593.0,14,1,High,Good,Yes,14.0,10.0,4,Bachelor,Married,Yes,2018-01-30
+EMP0362,39.0,Male,Sales,Sales Executive,,4,3,Medium,Good,No,2.0,67.0,3,High School,Single,No,2023-06-09
+EMP0363,59.0,Male,HR,HR Executive,85475.0,18,13,Medium,Good,Yes,39.0,28.0,3,Master,Divorced,No,2018-11-30
+EMP0364,41.0,Male,Sales,Account Manager,62436.0,11,6,High,Poor,Yes,30.0,31.0,3,Bachelor,Single,Yes,2026-05-20
+EMP0365,52.0,Male,Sales,Sales Executive,98316.0,31,5,Medium,Fair,No,7.0,11.0,3,Master,Single,No,2025-03-01
+EMP0366,53.0,Male,HR,HR Executive,92704.0,32,3,High,Good,Yes,8.0,46.0,3,Diploma,Single,No,2022-04-22
+EMP0367,34.0,Female,Marketing,Digital Marketer,58816.0,6,1,Medium,Fair,No,24.0,22.0,3,Bachelor,Single,No,2018-12-29
+EMP0368,39.0,Female,Marketing,Digital Marketer,52285.0,6,2,Low,Excellent,No,15.0,42.0,3,Bachelor,Divorced,No,2018-11-03
+EMP0369,58.0,Male,Operations,Operations Executive,99940.0,35,7,Very High,Good,No,28.0,36.0,4,Diploma,Married,No,2021-04-05
+EMP0370,59.0,Female,Operations,Operations Executive,62734.0,9,9,Medium,Good,No,7.0,62.0,2,Bachelor,Single,No,2023-11-05
+EMP0371,48.0,Male,Operations,Operations Executive,61450.0,6,1,Low,Good,Yes,30.0,64.0,5,Master,Divorced,Yes,2025-04-20
+EMP0372,45.0,Female,Finance,Financial Analyst,99962.0,20,14,Very High,Fair,No,40.0,74.0,3,Bachelor,Single,No,2024-07-20
+EMP0373,43.0,Male,Marketing,Marketing Executive,46123.0,1,1,Low,Good,No,9.0,47.0,4,Diploma,Single,No,2016-07-02
+EMP0374,59.0,Female,Marketing,Digital Marketer,69843.0,13,12,High,Fair,No,32.0,69.0,3,Bachelor,Single,No,2022-09-29
+EMP0375,56.0,Female,Finance,Finance Manager,,34,9,High,Excellent,No,6.0,15.0,4,Bachelor,Single,No,2019-03-23
+EMP0376,28.0,Male,IT,Software Engineer,74278.0,2,1,Medium,Excellent,Yes,31.0,49.0,3,Bachelor,Divorced,Yes,2024-05-05
+EMP0377,40.0,Female,Marketing,Marketing Executive,64753.0,6,0,High,Fair,No,38.0,72.0,4,Master,Married,No,2022-04-27
+EMP0378,58.0,Female,Finance,Accountant,,8,4,Very High,Good,Yes,30.0,26.0,4,Bachelor,Single,Yes,2022-12-02
+EMP0379,40.0,Male,Marketing,Brand Manager,53211.0,5,1,Medium,Fair,Yes,36.0,,2,Bachelor,Married,No,2019-02-20
+EMP0380,50.0,Male,HR,Recruiter,78904.0,17,5,Very High,Good,Yes,1.0,74.0,2,PhD,Married,No,2022-03-08
+EMP0381,40.0,Male,Marketing,Brand Manager,89536.0,15,9,Very High,Good,Yes,9.0,75.0,4,Diploma,Single,No,2025-09-28
+EMP0382,36.0,Male,Finance,Finance Manager,74793.0,14,5,High,Fair,Yes,2.0,15.0,4,Bachelor,Married,No,2021-03-26
+EMP0383,27.0,Female,Marketing,Brand Manager,57427.0,4,3,Very High,Excellent,Yes,24.0,54.0,4,Bachelor,Married,No,2018-04-26
+EMP0384,41.0,Female,IT,System Administrator,94307.0,14,13,High,Good,Yes,27.0,22.0,5,Master,Divorced,No,2018-09-03
+EMP0385,35.0,Female,Sales,Sales Executive,54595.0,4,3,High,Poor,Yes,12.0,76.0,5,Bachelor,Divorced,No,2021-02-17
+EMP0386,33.0,Male,HR,HR Executive,57041.0,6,2,High,Fair,Yes,2.0,5.0,4,Diploma,Married,No,2025-05-24
+EMP0387,52.0,Female,Marketing,Brand Manager,60316.0,7,4,Medium,Fair,No,38.0,66.0,4,Bachelor,Married,No,2016-06-30
+EMP0388,52.0,Female,Marketing,Brand Manager,70751.0,7,5,Medium,Poor,No,11.0,11.0,4,Bachelor,Married,No,2018-01-14
+EMP0389,25.0,Female,Marketing,Digital Marketer,58036.0,2,1,High,Fair,No,21.0,43.0,4,Bachelor,Divorced,No,2018-10-01
+EMP0390,28.0,Male,Marketing,Digital Marketer,51373.0,5,1,Medium,Fair,No,10.0,69.0,3,Diploma,Single,No,2017-04-19
+EMP0391,55.0,Male,Operations,Coordinator,122380.0,34,3,Low,Poor,No,29.0,71.0,3,Master,Married,Yes,2023-02-18
+EMP0392,41.0,Female,HR,HR Manager,37108.0,0,0,Medium,Fair,No,8.0,14.0,3,High School,Married,Yes,2016-10-05
+EMP0393,34.0,Male,Finance,Financial Analyst,61969.0,1,0,Medium,Poor,Yes,39.0,31.0,3,Bachelor,Single,No,2017-03-01
+EMP0394,44.0,Male,HR,HR Manager,48858.0,0,0,High,Good,No,7.0,79.0,3,Master,Divorced,No,2020-06-04
+EMP0395,,Male,HR,HR Manager,,4,1,Medium,Good,No,29.0,18.0,3,Diploma,Married,No,2023-03-22
+EMP0396,35.0,Female,Finance,Accountant,68120.0,8,3,Medium,Good,No,36.0,10.0,3,High School,Married,No,2023-02-07
+EMP0397,40.0,Male,Sales,Sales Representative,76988.0,14,9,High,Fair,No,31.0,52.0,3,Diploma,Divorced,No,2019-03-27
+EMP0398,28.0,Male,Finance,Finance Manager,74409.0,6,3,Medium,Good,No,24.0,30.0,3,Bachelor,Divorced,No,2018-10-14
+EMP0399,36.0,Female,Finance,Financial Analyst,83449.0,13,11,High,Good,No,31.0,56.0,4,PhD,Divorced,No,2023-12-23
+EMP0400,51.0,Female,IT,Data Analyst,73156.0,3,0,Low,Poor,No,2.0,27.0,4,Bachelor,Divorced,Yes,2016-07-12
+EMP0401,41.0,Female,IT,Data Analyst,96595.0,19,3,High,Fair,No,,48.0,4,Master,Divorced,No,2025-12-30
+EMP0402,24.0,Male,Operations,Operations Executive,58329.0,3,0,Medium,Poor,Yes,32.0,60.0,3,Diploma,Divorced,No,2021-10-18
+EMP0403,29.0,Female,Finance,Accountant,74429.0,7,7,Medium,Good,No,21.0,12.0,4,High School,Single,No,2022-11-29
+EMP0404,44.0,Male,HR,Recruiter,97631.0,23,0,Very High,Good,No,16.0,44.0,3,Bachelor,Divorced,No,2020-06-23
+EMP0405,29.0,Male,Sales,Sales Representative,55021.0,5,1,Very High,Good,Yes,31.0,80.0,4,High School,Married,No,2020-12-24
+EMP0406,46.0,Male,Finance,Finance Manager,77243.0,10,9,Medium,Good,No,40.0,43.0,4,Bachelor,Married,No,2022-08-13
+EMP0407,26.0,Male,HR,Recruiter,46496.0,4,1,Medium,Fair,Yes,38.0,48.0,5,Bachelor,Divorced,No,2017-01-23
+EMP0408,49.0,Female,Operations,Operations Manager,63816.0,6,2,Medium,Good,No,17.0,70.0,4,Bachelor,Divorced,No,2024-04-17
+EMP0409,55.0,Male,HR,HR Executive,62931.0,11,9,Very High,Fair,No,34.0,,4,Bachelor,Single,No,2024-09-23
+EMP0410,41.0,Female,HR,HR Executive,73169.0,13,6,Medium,Good,No,39.0,35.0,3,Bachelor,Single,No,2018-08-08
+EMP0411,23.0,Male,HR,HR Executive,42952.0,0,0,High,Poor,No,17.0,,3,Bachelor,Single,Yes,2018-01-22
+EMP0412,53.0,Female,Marketing,Marketing Executive,49514.0,1,0,Very High,Good,No,9.0,35.0,5,Diploma,Divorced,No,2017-01-09
+EMP0413,55.0,Male,Operations,Operations Executive,132620.0,33,8,High,Fair,Yes,28.0,32.0,4,Diploma,Single,No,2023-09-30
+EMP0414,50.0,Female,HR,Recruiter,67207.0,13,4,Very High,Fair,No,10.0,51.0,3,Bachelor,Married,No,2020-07-11
+EMP0415,60.0,Male,IT,Software Engineer,73938.0,2,2,Medium,Good,No,35.0,35.0,4,Master,Married,No,2023-02-20
+EMP0416,38.0,Male,Sales,Sales Representative,60010.0,9,1,Very High,Good,Yes,18.0,15.0,5,Master,Married,No,2024-02-11
+EMP0417,48.0,Female,Finance,Finance Manager,118054.0,26,10,Medium,Fair,No,30.0,8.0,3,Master,Divorced,No,2024-06-09
+EMP0418,50.0,Female,Marketing,Marketing Executive,79714.0,25,4,High,Fair,Yes,21.0,62.0,3,Bachelor,Divorced,No,2017-12-01
+EMP0419,33.0,Male,HR,Recruiter,66799.0,10,9,Medium,Good,Yes,2.0,76.0,3,Bachelor,Divorced,No,2020-01-13
+EMP0420,51.0,Male,HR,HR Executive,45085.0,6,2,Medium,Poor,No,34.0,60.0,3,Master,Married,No,2017-08-19
+EMP0421,29.0,Male,Marketing,Digital Marketer,61891.0,3,1,High,Good,No,19.0,29.0,3,Bachelor,Married,No,2019-08-20
+EMP0422,40.0,Female,HR,HR Executive,62108.0,8,3,,Good,No,,32.0,3,Master,Divorced,No,2017-12-27
+EMP0423,60.0,Male,Finance,Finance Manager,81445.0,16,2,Medium,Excellent,Yes,17.0,69.0,3,Bachelor,Married,No,2016-01-08
+EMP0424,45.0,Female,Finance,Finance Manager,64646.0,4,4,Medium,Fair,Yes,34.0,60.0,3,Diploma,Single,No,2017-01-04
+EMP0425,30.0,Female,IT,Software Engineer,80612.0,7,4,High,Good,Yes,11.0,45.0,5,Master,Married,No,2022-01-08
+EMP0426,50.0,Male,HR,HR Manager,37398.0,1,0,Medium,Good,Yes,29.0,50.0,2,PhD,Divorced,No,2026-02-06
+EMP0427,53.0,Male,Finance,Accountant,65898.0,7,2,Medium,Fair,Yes,38.0,5.0,5,,Divorced,No,2021-02-12
+EMP0428,26.0,Female,HR,Recruiter,50931.0,1,1,Very High,Fair,Yes,10.0,8.0,3,High School,Divorced,Yes,2017-05-18
+EMP0429,51.0,Male,Marketing,Digital Marketer,102100.0,20,8,High,Excellent,Yes,4.0,41.0,5,Bachelor,Single,No,2017-11-25
+EMP0430,57.0,Female,Marketing,Marketing Executive,95564.0,24,2,Very High,Poor,Yes,26.0,41.0,5,Bachelor,Divorced,No,2018-08-27
+EMP0431,,Female,HR,HR Executive,250000.0,15,13,High,Excellent,No,25.0,65.0,3,Bachelor,Divorced,No,2025-12-24
+EMP0432,49.0,Male,Finance,Financial Analyst,114478.0,25,11,Low,Fair,No,32.0,72.0,3,Bachelor,Divorced,No,2020-01-11
+EMP0433,51.0,Male,Sales,Sales Representative,73235.0,13,1,Very High,Excellent,Yes,36.0,14.0,3,Master,Divorced,No,2021-08-17
+EMP0434,49.0,Male,Sales,Account Manager,78790.0,13,1,Medium,Good,No,30.0,27.0,4,Master,Married,No,2015-05-14
+EMP0435,48.0,Male,Sales,Sales Executive,90144.0,22,9,Medium,Excellent,No,12.0,15.0,4,Master,Divorced,No,2019-03-14
+EMP0436,49.0,Female,IT,Software Engineer,87057.0,17,0,,Good,Yes,40.0,51.0,3,Bachelor,Divorced,No,2025-12-01
+EMP0437,41.0,Male,Marketing,Digital Marketer,46179.0,2,0,High,Fair,Yes,16.0,60.0,4,Master,Divorced,Yes,2025-10-16
+EMP0438,41.0,Male,HR,HR Executive,72292.0,14,2,Medium,Good,Yes,29.0,79.0,3,Diploma,Married,No,2025-07-29
+EMP0439,25.0,Male,Operations,Operations Manager,58148.0,2,0,Medium,Good,No,32.0,56.0,3,Bachelor,Divorced,No,2021-07-10
+EMP0440,53.0,Male,Marketing,Brand Manager,70191.0,14,11,High,Fair,Yes,32.0,49.0,4,Bachelor,Married,No,2025-08-13
+EMP0441,40.0,Male,Sales,Sales Executive,58602.0,6,3,Very High,Fair,Yes,19.0,54.0,3,PhD,Divorced,No,2025-07-04
+EMP0442,45.0,Male,Marketing,Brand Manager,83489.0,15,5,High,Fair,Yes,27.0,68.0,4,Bachelor,Single,Yes,2026-01-14
+EMP0443,23.0,Male,Operations,Operations Executive,58021.0,1,1,Very High,Poor,Yes,,34.0,4,Diploma,Single,Yes,2024-08-28
+EMP0444,43.0,Female,Finance,Accountant,80122.0,11,0,Very High,Good,No,30.0,19.0,5,PhD,Divorced,No,2016-02-18
+EMP0445,57.0,Female,Operations,Operations Executive,50566.0,2,2,Very High,Fair,No,7.0,24.0,5,Bachelor,Married,No,2024-11-25
+EMP0446,34.0,Female,HR,HR Executive,47510.0,7,6,Medium,Fair,No,16.0,24.0,4,Master,Divorced,No,2024-04-22
+EMP0447,30.0,Male,Finance,Financial Analyst,76941.0,6,3,High,Good,No,34.0,13.0,5,High School,Married,No,2018-04-07
+EMP0448,49.0,Female,Finance,Financial Analyst,62091.0,1,1,High,Excellent,No,26.0,75.0,3,Master,Divorced,No,2021-08-19
+EMP0449,44.0,Female,Marketing,Digital Marketer,53000.0,0,0,Medium,Fair,No,26.0,30.0,4,Master,Single,No,2024-12-01
+EMP0450,,Male,Sales,Account Manager,66023.0,12,11,Low,Good,No,2.0,74.0,3,,Single,No,2018-08-03
+EMP0451,54.0,Male,IT,ML Engineer,,7,0,Low,Good,No,30.0,48.0,3,PhD,Divorced,Yes,2021-09-06
+EMP0452,56.0,Male,Operations,Coordinator,75029.0,14,5,High,Fair,No,21.0,71.0,4,Bachelor,Married,No,2020-07-21
+EMP0453,31.0,Female,Finance,Financial Analyst,63600.0,6,6,Low,Fair,Yes,17.0,79.0,3,Bachelor,Married,Yes,2024-01-13
+EMP0454,53.0,Male,Finance,Finance Manager,97156.0,26,5,Low,Good,Yes,30.0,65.0,4,High School,Single,No,2017-08-25
+EMP0455,29.0,Female,Operations,Operations Manager,59737.0,6,0,Medium,Good,No,32.0,8.0,2,Master,Single,No,2021-10-20
+EMP0456,25.0,Female,Operations,Operations Manager,51281.0,2,1,,Fair,No,37.0,44.0,4,Bachelor,Married,No,2024-05-13
+EMP0457,60.0,Female,Finance,Accountant,78291.0,8,2,Medium,Excellent,No,15.0,55.0,3,Bachelor,Single,No,2024-03-09
+EMP0458,39.0,Male,Marketing,Digital Marketer,54871.0,2,0,Medium,Good,No,40.0,74.0,4,Bachelor,Single,No,2016-11-28
+EMP0459,34.0,Male,Operations,Coordinator,86442.0,12,7,High,Excellent,Yes,38.0,61.0,4,High School,Divorced,No,2019-08-13
+EMP0460,47.0,Female,Operations,Operations Manager,98830.0,18,1,,Poor,No,6.0,19.0,3,PhD,Divorced,No,2023-07-27
+EMP0461,31.0,Male,HR,Recruiter,40292.0,2,1,Medium,Good,Yes,20.0,54.0,3,High School,Single,No,2015-08-11
+EMP0462,38.0,Female,Finance,Accountant,68990.0,12,1,Medium,Good,Yes,4.0,45.0,4,Bachelor,Married,No,2017-07-31
+EMP0463,23.0,Female,Sales,Sales Representative,45647.0,1,0,Low,Good,No,37.0,57.0,4,Bachelor,Divorced,No,2017-10-25
+EMP0464,31.0,Female,Operations,Operations Executive,65532.0,5,4,Very High,Good,Yes,11.0,5.0,5,High School,Married,Yes,2025-06-03
+EMP0465,46.0,Female,IT,System Administrator,87572.0,11,10,Medium,Good,No,8.0,22.0,3,Master,Married,No,2017-01-04
+EMP0466,54.0,Female,Finance,Financial Analyst,104282.0,20,10,Medium,Good,No,39.0,47.0,4,High School,Divorced,No,2019-09-22
+EMP0467,22.0,Male,HR,HR Manager,47240.0,1,0,High,Good,Yes,35.0,8.0,4,Master,Divorced,Yes,2016-10-26
+EMP0468,29.0,Male,Finance,Finance Manager,68019.0,5,3,High,Excellent,No,29.0,6.0,4,Diploma,Single,No,2023-04-23
+EMP0469,34.0,Male,IT,System Administrator,65490.0,1,1,Low,Good,No,13.0,55.0,5,Diploma,Married,No,2019-09-09
+EMP0470,53.0,Male,Operations,Coordinator,71770.0,10,8,,Fair,No,17.0,,4,Master,Divorced,No,2016-06-16
+EMP0471,34.0,Male,Marketing,Digital Marketer,70564.0,13,10,High,Excellent,No,21.0,60.0,4,Master,Married,No,2024-07-30
+EMP0472,55.0,Female,IT,Software Engineer,124734.0,29,15,,Fair,No,1.0,55.0,5,Diploma,Single,No,2025-01-25
+EMP0473,36.0,Female,Operations,Operations Executive,70468.0,13,1,High,Poor,Yes,17.0,36.0,3,Diploma,Single,No,2015-07-16
+EMP0474,43.0,Male,IT,Software Engineer,94293.0,16,7,Low,Good,No,25.0,45.0,3,Master,Divorced,Yes,2016-05-12
+EMP0475,25.0,Female,Sales,Sales Executive,55457.0,3,0,High,Good,No,7.0,57.0,3,Diploma,Divorced,No,2023-07-22
+EMP0476,22.0,Female,Marketing,Brand Manager,58177.0,1,1,Low,Good,No,34.0,47.0,4,Bachelor,Single,No,2015-08-01
+EMP0477,60.0,Male,Sales,Sales Executive,61201.0,4,4,Medium,Good,No,16.0,22.0,4,Master,Single,No,2024-12-21
+EMP0478,59.0,Male,HR,Recruiter,94161.0,27,11,Low,Fair,No,34.0,80.0,4,Bachelor,Single,No,2023-04-10
+EMP0479,54.0,Female,Sales,Sales Executive,48913.0,3,3,Medium,Poor,No,39.0,47.0,4,Master,Divorced,Yes,2025-09-02
+EMP0480,48.0,Female,IT,System Administrator,81583.0,10,2,Medium,Excellent,No,40.0,32.0,5,Diploma,Divorced,No,2020-03-01
+EMP0074,55.0,Male,Sales,Account Manager,74199.0,13,6,High,Good,Yes,10.0,25.0,3,Master,Single,No,2016-11-26
+EMP0415,60.0,Male,IT,Software Engineer,73938.0,2,2,Medium,Good,No,35.0,35.0,4,Master,Married,No,2023-02-20
+EMP0395,34.0,Male,HR,HR Manager,44270.0,4,1,Medium,Good,No,29.0,18.0,3,Diploma,Married,No,2023-03-22
+EMP0278,23.0,Female,Operations,Operations Executive,50712.0,1,0,Very High,Good,No,9.0,21.0,3,Bachelor,Single,No,2021-05-16
+EMP0400,51.0,Female,IT,Data Analyst,73156.0,3,0,Low,Poor,No,2.0,27.0,4,Bachelor,Divorced,Yes,2016-07-12
+EMP0173,27.0,Male,Sales,Sales Executive,56415.0,3,0,High,Good,No,11.0,68.0,3,PhD,Divorced,No,2018-01-29
+EMP0269,36.0,Male,IT,Data Analyst,83968.0,6,6,Low,Excellent,No,35.0,10.0,3,Master,Married,No,2026-01-18
+EMP0376,28.0,Male,IT,Software Engineer,74278.0,2,1,Medium,Excellent,Yes,31.0,49.0,3,Bachelor,Divorced,Yes,2024-05-05
+EMP0078,51.0,Female,IT,Data Analyst,103035.0,26,11,High,Good,No,15.0,47.0,3,Master,Single,No,2021-12-16
+EMP0443,23.0,Male,Operations,Operations Executive,58021.0,1,1,Very High,Poor,Yes,120.0,34.0,4,Diploma,Single,Yes,2024-08-28
+EMP0010,26.0,Male,Marketing,Digital Marketer,59657.0,4,1,Medium,Excellent,No,20.0,56.0,4,PhD,Divorced,No,2019-10-02
+EMP0282,49.0,Female,IT,Software Engineer,117686.0,20,7,High,Fair,No,13.0,13.0,4,Diploma,Married,No,2021-01-11
+EMP0434,49.0,Male,Sales,Account Manager,78790.0,13,1,Medium,Good,No,30.0,27.0,4,Master,Married,No,2015-05-14
+EMP0299,48.0,Male,IT,ML Engineer,117177.0,27,3,Low,Good,No,21.0,74.0,4,Bachelor,Married,No,2021-11-01
+EMP0031,31.0,Female,Sales,Sales Executive,56109.0,3,3,Medium,Good,Yes,38.0,7.0,3,Master,Divorced,Yes,2024-06-03
+EMP0094,52.0,Female,Marketing,Digital Marketer,69350.0,11,2,Medium,Poor,No,20.0,70.0,4,Bachelor,Divorced,Yes,2015-12-10
+EMP0056,40.0,Male,HR,HR Manager,51228.0,7,1,Low,Fair,No,21.0,12.0,4,Bachelor,Married,Yes,2015-08-26
+EMP0424,45.0,Female,Finance,Finance Manager,64646.0,4,4,Medium,Fair,Yes,34.0,60.0,3,Diploma,Single,No,2017-01-04
+EMP0034,,Male,Finance,Accountant,75708.0,7,5,Very High,Good,No,35.0,11.0,3,,Married,No,2025-07-19
+EMP0204,41.0,Female,Sales,Sales Representative,73915.0,9,4,Very High,Fair,No,18.0,58.0,3,Bachelor,Single,No,2024-12-08
